@@ -60,7 +60,22 @@ async function loadQQBotConfig() {
 if (configs.QQBotsendlink) {
     QQBotconfig = await loadQQBotConfig()
     if (!QQBotconfig) {
-        logger.error('[Bili-plugin] 未找到QQBot的配置文件 直接发链接功能 将无法使用')
+        const modernAdapterPaths = [
+            '../../../plugins/QQBot-Plugin/adapter/adapter.js',
+            '../../../plugins/Yunzai-QQBot-Plugin/adapter/adapter.js'
+        ]
+        const hasModernQQBot = modernAdapterPaths.some(p => {
+            try {
+                return fs.existsSync(new URL(p, import.meta.url))
+            } catch {
+                return false
+            }
+        })
+        if (hasModernQQBot) {
+            logger.mark('[Bili-plugin] 已找到篇 QQBot配置文件 直接发链接功能 可使用')
+        } else {
+            logger.error('[Bili-plugin] 未找到QQBot的配置文件 直接发链接功能 将无法使用')
+        }
     }
 }
 
