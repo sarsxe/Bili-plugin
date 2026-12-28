@@ -14,7 +14,7 @@ export class Bililogin extends plugin {
             name: "Bili:登录",
             desc: "登录",
             event: "message",
-            priority: Number.MIN_SAFE_INTEGER,
+            priority: 1145,
             rule: [{
                     reg: /^#?(B|b|币|逼|比|🖊|毕|哔|必|壁)(站|瞻|蘸|占|战|斩|展|沾|栈|湛)(扫码)?(登陆|登录)$/,
                     fnc: "bililogin"
