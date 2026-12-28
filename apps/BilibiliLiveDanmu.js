@@ -11,7 +11,7 @@ export class BilibiliLiveDanmu extends plugin {
       name: 'Bili:直播间推送',
       dsc: '实时监听房间',
       event: 'message',
-      priority: Number.MIN_SAFE_INTEGER,
+      priority: 1145,
       rule: [
         {
           reg: '^#?开始推送直播间(.*)$',
