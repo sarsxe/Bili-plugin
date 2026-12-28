@@ -8,7 +8,7 @@ export class BiliSearch extends plugin {
             name: "Bili:查询UP",
             desc: "简单的查询",
             event: "message",
-            priority: Number.MIN_SAFE_INTEGER,
+            priority: 1145,
             rule: [{
                 reg: /^#?查询up(.*)/mi,
                 fnc: "Searchup"
