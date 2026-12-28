@@ -13,7 +13,7 @@ export class BiliTaskDaily extends plugin {
             name: "Bili:日签打卡",
             desc: "QQ日签打卡",
             event: "message",
-            priority: Number.MIN_SAFE_INTEGER,
+            priority: 1145,
             rule: [{
                 reg: /^#?日签打卡$/,
                 fnc: "QQDailysign",
