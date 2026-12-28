@@ -9,7 +9,7 @@ export class Help extends plugin {
         super({
             name: "Bili:帮助",
             event: "message",
-            priority: Number.MIN_SAFE_INTEGER,
+            priority: 1145,
             rule: [{
                     reg: '^#?(B|b|币|逼|比|🖊|毕|哔|必|壁)(站|瞻|蘸|占|战|斩|展|沾|栈|湛)(功能|菜单|帮助|指令|help)$',
                     fnc: "allHelp"
