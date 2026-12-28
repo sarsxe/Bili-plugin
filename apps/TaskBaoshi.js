@@ -14,7 +14,7 @@ export class BiliTaskBaoshi extends plugin {
             name: "Bili:整点报时",
             desc: "整点语音报时",
             event: "message",
-            priority: Number.MIN_SAFE_INTEGER,
+            priority: 1145,
             rule: []
         });
         this.task = {
