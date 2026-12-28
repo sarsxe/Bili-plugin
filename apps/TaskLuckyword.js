@@ -19,7 +19,7 @@ export class BiliTaskLuckyword extends plugin {
             name: "Bili:幸运字符",
             desc: "自动抽幸运字符",
             event: "message",
-            priority: Number.MIN_SAFE_INTEGER,
+            priority: 1145,
             rule: [{
                 reg: /^#?执行抽幸运字符$/,
                 fnc: "autolukyword",
