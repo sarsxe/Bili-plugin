@@ -12,7 +12,7 @@ export class Biliupdate extends plugin {
     super({
       name: "Bili:更新",
       event: "message",
-      priority: Number.MIN_SAFE_INTEGER,
+      priority: 1145,
       rule: [
         {
           reg: `^#*(哔站|B站|b站|${pluginName})(插件)?(强制)?更新$|^#*(强制)?(哔站|B站|b站|${pluginName})更新(插件)?$`,
