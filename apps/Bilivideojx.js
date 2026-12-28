@@ -13,7 +13,7 @@ export class Bilijx extends plugin {
             name: "Bili:视频解析",
             desc: "B站链接解析增强版",
             event: "message",
-            priority: Number.MIN_SAFE_INTEGER,
+            priority: 1145,
             rule: [{
                 reg: 'bilibili.com|b23.tv|bili2233.cn',
                 fnc: "handleRedirect"
