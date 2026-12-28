@@ -12,7 +12,7 @@ export class Biliwife extends plugin {
             name: 'Bili:娶群友',
             dsc: '娶群友',
             event: 'message.group',
-            priority: Number.MIN_SAFE_INTEGER,
+            priority: 1145,
             rule: [{
                 reg: "^(我(老婆|老公)呢|今日(老婆|老公))$",
                 fnc: 'whoisMyWife'
