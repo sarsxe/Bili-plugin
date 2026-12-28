@@ -19,7 +19,7 @@ export class BiliTaskDanmu extends plugin {
             name: "Bili:自动弹幕",
             desc: "自动发送直播弹幕",
             event: "message",
-            priority: Number.MIN_SAFE_INTEGER,
+            priority: 1145,
             rule: []
         });
         this.task = {
