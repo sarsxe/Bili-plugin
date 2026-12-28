@@ -19,6 +19,9 @@ export class BiliAccount extends plugin {
                 reg: /^#?校验(B|b|币|逼|比|🖊|毕|哔|必|壁)?(站|瞻|蘸|占|战|斩|展|沾|栈|湛)?插件(可用性)?$/,
                 fnc: "BiliPlugin"
             },{
+                reg: /^#?(今|本)(日|天)?(B|b)?(运|云)?(势|气|)?$/,
+                fnc: "Biliys"
+            },{
                 reg: /^#?节(假)?日查询$/,
                 fnc: "festival"
             }]
@@ -42,6 +45,34 @@ export class BiliAccount extends plugin {
         } catch (err) {
             logger.error("[Bili-plugin]校验失败：", err);
             e.reply("不好啦~插件凉凉惹TAT", true);
+        }
+    }
+
+    async Biliys (e) {
+     try{
+            let url = 'http://datukuai.top:1450/jrys.php?qq=' + String(e.user_id)
+            let res = await fetch(url)
+            res = await res.json()
+            
+    
+            let fortuneSummary = res.fortuneSummary
+            let luckyStar = res.luckyStar
+            let signText = res.signText
+            let unSignText = res.unSignText
+            let msg = `运势：${fortuneSummary},\n星级：${luckyStar}\n点评：${signText}\n解读：${unSignText}`
+            e.reply([segment.at(e.user_id), '\n', msg])
+        }catch{
+            let url = 'https://api.fanlisky.cn/api/qr-fortune/get/' + String(e.user_id)
+            let res = await fetch(url)
+            res = await res.json()
+            res =res.data
+    
+            let fortuneSummary = res.fortuneSummary
+            let luckyStar = res.luckyStar
+            let signText = res.signText
+            let unSignText = res.unSignText
+            let msg = `运势：${fortuneSummary},\n星级：${luckyStar}\n点评：${signText}\n解读：${unSignText}`
+            e.reply([segment.at(e.user_id), '\n', msg])
         }
     }
 
