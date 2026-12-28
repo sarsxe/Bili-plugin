@@ -19,7 +19,7 @@ export class BiliTaskDellog extends plugin {
             name: "Bili:删除日志",
             desc: "自动删除B站日志文件",
             event: "message",
-            priority: Number.MIN_SAFE_INTEGER,
+            priority: 1145,
             rule: []
         });
         this.task = {
