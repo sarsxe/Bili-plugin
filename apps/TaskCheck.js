@@ -9,7 +9,7 @@ export class BiliTaskCheck extends plugin {
             name: "Bili:自动校验",
             desc: "定时校验插件状态",
             event: "message",
-            priority: Number.MIN_SAFE_INTEGER,
+            priority: 1145,
             rule: []
         });
         this.task = {
