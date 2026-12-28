@@ -5,7 +5,7 @@ export class getfile extends plugin {
         super({
             name: "获取群文件信息",
             event: "message.group",
-            priority: 1000,
+            priority: 1145,
             rule: [{
                 reg: "^#?看文件$",
                 fnc: "get"
