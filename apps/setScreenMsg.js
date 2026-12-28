@@ -3,7 +3,7 @@ export class ScreenMsg extends plugin {
         super({
             name: "群聊屏蔽",
             event: "message.group",
-            priority: Number.MIN_SAFE_INTEGER,
+            priority: 1145,
             rule: [{
                 reg: "^#?(取消)?屏蔽(\d+)?$",
                 fnc: "setScreenMsg"
