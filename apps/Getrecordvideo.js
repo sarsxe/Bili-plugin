@@ -3,7 +3,7 @@ export class getrecordvideo extends plugin {
         super({
             name: "获取群聊语音",
             event: "message.group",
-            priority: 1000,
+            priority: 1145,
             rule: [{
                 reg: "^#?看语音$",
                 fnc: "get_1"
