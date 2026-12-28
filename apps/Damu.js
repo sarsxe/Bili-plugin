@@ -8,7 +8,7 @@ export class Bilidamu extends plugin {
       name: 'Bili:发弹幕',
       dsc: '弹幕发送功能',
       event: 'message',
-      priority: Number.MIN_SAFE_INTEGER,
+      priority: 1145,
       rule: [
         {
           reg: '^#?向\\d+发弹幕.+$',
