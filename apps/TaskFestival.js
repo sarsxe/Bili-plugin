@@ -14,7 +14,7 @@ export class BiliTaskFestival extends plugin {
             name: "Bili:节日推送",
             desc: "自动节日推送",
             event: "message",
-            priority: Number.MIN_SAFE_INTEGER,
+            priority: 1145,
             rule: []
         });
         this.task = {
