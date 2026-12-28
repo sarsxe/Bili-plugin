@@ -71,7 +71,7 @@ export class Bilirecall extends plugin {
             name: "Bili:撤回监听",
             desc: "撤回通知",
             event: "notice.group.recall",
-            priority: Infinity,
+            priority: 4514,
         })
     }
 
